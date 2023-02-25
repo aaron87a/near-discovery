@@ -12,10 +12,10 @@ export default function OpenModal(props) {
   return (
     <Modal centered scrollable show={show} onHide={onHide}>
       <Modal.Header closeButton>
-        <Modal.Title>Open widget</Modal.Title>
+        <Modal.Title>Open a Component</Modal.Title>
       </Modal.Header>
       <Modal.Body>
-        <label htmlFor="widget-src-input" className="form-label">
+        <label htmlFor="widget-src-input" className="form-label text-secondary">
           Widget name <span className="text-muted">(or path)</span>
         </label>
         <input
@@ -41,20 +41,8 @@ export default function OpenModal(props) {
         >
           Open
         </button>
-        <button
-          className="btn btn-outline-success"
-          disabled={widgetSrc && widgetSrc.indexOf("/") !== -1}
-          onClick={(e) => {
-            e.preventDefault();
-            onNew(widgetSrc);
-            setWidgetSrc("");
-            onHide();
-          }}
-        >
-          Create New
-        </button>
         <button className="btn btn-secondary" onClick={onHide}>
-          Close
+          Cancel
         </button>
       </Modal.Footer>
     </Modal>
