@@ -49,7 +49,8 @@ export async function init() {
 
   getAnonymousId();
 
-  const segmentKey = networkId === 'testnet' ? 'diA7hiO28gGeb9fxn615Xs91uX3GyYhL' : 'gVheHtpTIWpmstSvXjGkSY80nGEXgHX4';
+  const rudderAnalyticsKey = networkId === 'testnet' ? '2R7K9phhzpFzk2zFIq2EFBtJ8BM' : '2R7K9phhzpFzk2zFIq2EFBtJ8BM';
+  const rudderStackDataPlaneUrl = 'https://neardiscovery.dataplane.rudderstack.com';
 
   const options =
     typeof window === 'undefined'
